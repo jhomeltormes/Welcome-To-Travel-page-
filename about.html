@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <center>
+        <a href="index.html">Home</a> |
+        <a href="about.html">Explore</a> |
+        <a href="services.html">Origins</a> |
+        <a href="gallery.html">About</a> |
+        <a href="contact.html">Contact</a>
+
+        
+    </center>
+    <title>Explore - Travel Page</title>
+    <style>
+        body {
+            background-color: lightblue;
+            font-family: 'Poppins', sans-serif;
+            color: #000;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px 20px 20px;
+        }
+
+        header h1 {
+            font-size: 2.8em;
+            color: #1e90ff;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2em;
+            max-width: 700px;
+            margin: auto;
+        }
+
+        .cards-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 40px 20px;
+        }
+
+        .card {
+            background-color: rgba(255,255,255,0.8);
+            border-radius: 15px;
+            overflow: hidden;
+            width: 250px;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 12px 20px rgba(0,0,0,0.3);
+        }
+
+        .card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 15px;
+            text-align: center;
+        }
+
+        .card-content h3 {
+            margin-bottom: 10px;
+            color: #ff4500;
+        }
+
+        .card-content p {
+            font-size: 0.95em;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Explore Destinations</h1>
+        <p>Discover beautiful places, hidden gems, and travel tips that inspire your next adventure.</p>
+    </header>
+    
+
+    <div class="cards-container">
+        <!-- Card 1 -->
+        <div class="card">
+            <img src=calaguas.jpg alt="Beach">
+            <div class="card-content">
+                <h3>Beautiful Beaches</h3>
+                <p>Relax and enjoy the sun on pristine beaches around the world.</p>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card">
+            <img src=Mt.mayon.jpg alt="Mountains">
+            <div class="card-content">
+                <h3>Mountain</h3>
+                <p>Experience breathtaking views and adventure in the mountains.</p>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card">
+            <img src=church.jpg alt="City">
+            <div class="card-content">
+                <h3>Church</h3>
+                <p>Historic basilica and pilgrimage site in Naga City, rich in culture and tradition.".</p>
+            </div>
+        </div>
+        
+        <!-- Card 4 -->
+        <div class="card">
+            <img src=bicol.jpg alt="Forest">
+            <div class="card-content">
+                <h3>Nature</h3>
+                <p>A lush green paradise with scenic trails, waterfalls, and peaceful escapes into nature.".</p>
+            </div>
+        </div>
+    </div>
+
+
+</body>
+</html>

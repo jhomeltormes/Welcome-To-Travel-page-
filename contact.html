@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us - Travel Site</title>
+<style>
+    body {
+        background-color: lightblue;
+        font-family: 'Poppins', sans-serif;
+        margin: 0;
+        padding: 0;
+        color: #000;
+        text-align: center;
+    }
+
+    header {
+        padding: 40px 20px 20px 20px;
+    }
+
+    header h1 {
+        font-size: 3em;
+        color: #1e90ff;
+        margin-bottom: 10px;
+    }
+
+    header p {
+        font-size: 1.1em;
+        max-width: 700px;
+        margin: auto;
+        line-height: 1.6;
+    }
+
+    .contact-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 40px;
+        padding: 40px 20px;
+    }
+
+    .contact-card {
+        background-color: rgba(255,255,255,0.85);
+        border-radius: 15px;
+        width: 300px;
+        padding: 20px;
+        box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .contact-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 20px rgba(0,0,0,0.3);
+    }
+
+    .contact-card h3 {
+        color: #ff4500;
+        margin-bottom: 12px;
+    }
+
+    .contact-card p, .contact-card a {
+        font-size: 0.95em;
+        color: #000;
+        text-decoration: none;
+    }
+
+    /* Contact Form Styles */
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    input, textarea {
+        padding: 10px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        font-family: inherit;
+        font-size: 1em;
+    }
+
+    button {
+        padding: 12px;
+        border-radius: 50px;
+        border: none;
+        background-color: #1e90ff;
+        color: #fff;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background-color: #ff4500;
+    }
+
+    /* Extra Info Card */
+    .extra-info p {
+        margin: 8px 0;
+    }
+</style>
+</head>
+<body>
+  <center>
+        <a href="index.html">Home</a> |
+        <a href="about.html">Explore</a> |
+        <a href="services.html">Origins</a> |
+        <a href="gallery.html">About</a> |
+        <a href="contact.html">Contact</a>
+    </center>
+<header>
+    <h1>Contact Us</h1>
+    <p>Get in touch with us! Whether you have questions, feedback, or just want to say hello, we’re happy to hear from you.</p>
+</header>
+
+<div class="contact-container">
+
+    <!-- Contact Details -->
+    <div class="contact-card">
+        <h3>Contact Details</h3>
+        <p><strong>✉️Email:</strong> travelsite@gmail.com</p>
+        <p><strong>📱Phone:</strong> 09222555100</p>
+        <p><strong>📍Location:</strong> Pili, Camarines Sur, Philippines</p>
+    </div>
+
+    <!-- Social Media -->
+    <div class="contact-card">
+        <h3>Social Media</h3>
+        <p><a href="https://facebook.com/travelph" target="_blank">Facebook</a></p>
+      <img  src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" alt="Facebook" width="30">
+        
+        
+        <p><a href="https://instagram.com/travelPh" target="_blank">Instagram</a></p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg" alt="Instagram" width="30">
+        
+        <p><a href="https://tiktok.com/travelph" target="_blank">WhatsApp</a></p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" width="30">
+        
+    </div>
+
+    <!-- Contact Form -->
+    <div class="contact-card">
+        <h3>Send Us a Message</h3>
+        <form>
+            <input type="text" placeholder="Name" required>
+            <input type="email" placeholder="Email" required>
+            <input type="text" placeholder="Subject" required>
+            <textarea placeholder="Message" rows="4" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </div>
+
+    <!-- Extra Info -->
+    <div class="contact-card extra-info">
+        <h3>For more Info</h3>
+        <p><strong>Business Hours:</strong> Mon-Fri, 9:00 AM – 6:00 PM</p>
+        <p><strong>Response Time:</strong> Usually within
+        <p><strong>Messenger Chat:</strong> Available on request</p>
+    </div>
+
+</div>
+
+</body>
+</html>
